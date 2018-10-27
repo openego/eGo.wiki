@@ -39,6 +39,10 @@ In Order to check our setup.py use https://pypi.org/project/collective.checkdocs
 
 `pip3 install --index-url https://test.pypi.org/simple/ eGo --extra-index-url https://pypi.org/simple --process-dependency-links`
 
+#### Using Zenodo
+
+* https://guides.github.com/activities/citable-code/
+* http://help.zenodo.org/features/
 ### Links:
 Based on:
 [How to release (oemof)](https://github.com/oemof/oemof/wiki)
